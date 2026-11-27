@@ -13,6 +13,6 @@ public class ExampleMod {
     public static final String MODID = "examplemod";
 
     public ExampleMod(IEventBus modEventBus, ModContainer modContainer) {
-        modContainer.registerConfig(ModConfig.Type.COMMON, Config.SPEC);
+        modContainer.registerConfig(ModConfig.Type.LOCAL, Config.SPEC);
     }
 }
